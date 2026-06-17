@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/krant-bruiloft.html" }
+  ]
+}
